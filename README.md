@@ -39,3 +39,10 @@ A dedicated music project exploring digital signal processing and complex electr
 <!-- Pakeisk TAVO_VARTOTOJO_VARDAS į savo tikrąjį GitHub niką -->
 ![Sixic's GitHub stats](https://vercel.app)
 ![Top Langs](https://vercel.app)
+
+---
+
+## 📬 Connect with Me
+Let's discuss data pipelines, systems engineering, or complex algorithmic design:
+- 💼 **[Connect on LinkedIn](www.linkedin.com/in/skomantas-uselis-a05073312)**
+- ✉️ **[Email Me](mailto:useliisskomantas@gmail.com)**
